@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="FP.CSS">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">MediCare Hospital</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact / Appoinment</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="car" id="home">
+        <div class="container">
+            <div class="div2">
+                <h1>Excellence in Healthcare</h1>
+                <p>Compassionate care, advanced technology, and dedicated professionals working together for your health and wellbeing.</p>
+                <div class="buttons">
+                    <button class="div2-buttons"><a href="#contact" class="box">Apponiment</a></button>
+                    <button class="div2-buttons"><a href="#services" class="box">Our Services</a></button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Medical Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🫀</div>
+                    <h3>Cardiology</h3>
+                    <p>Comprehensive heart care with state-of-the-art cardiac facilities and experienced cardiologists.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧠</div>
+                    <h3>Neurology</h3>
+                    <p>Advanced neurological treatments and brain surgery with cutting-edge technology.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🦴</div>
+                    <h3>Orthopedics</h3>
+                    <p>Expert bone and joint care, including sports medicine and joint replacement surgery.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👶</div>
+                    <h3>Pediatrics</h3>
+                    <p>Specialized care for children from infancy through adolescence in a child-friendly environment.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🩻</div>
+                    <h3>Radiology</h3>
+                    <p>Advanced imaging services including MRI, CT scans, and digital X-rays for accurate diagnosis.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚑</div>
+                    <h3>Emergency Care</h3>
+                    <p>24/7 emergency services with rapid response times and life-saving critical care.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+        <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div>
+                    <h2 class="section-title" style="text-align: left;">About MediCare Hospital</h2>
+                    <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">
+                        For over 50 years, MediCare Hospital has been a cornerstone of healthcare excellence in our community. 
+                        We combine compassionate care with cutting-edge medical technology to provide the best possible 
+                        outcomes for our patients.
+                    </p>
+                    <p style="font-size: 1.1rem;">
+                        Our team of world-class physicians, nurses, and healthcare professionals are dedicated to treating 
+                        not just the condition, but the whole person. We believe in healing that encompasses physical, 
+                        emotional, and spiritual wellbeing.
+                    </p>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-number">50+</div>
+                        <div>Years of Service</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">500+</div>
+                        <div>Medical Staff</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">50K+</div>
+                        <div>Patients Annually</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">24/7</div>
+                        <div>Emergency Care</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+        <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us/ Book an Appointment</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 style="margin-bottom: 1.5rem;">Get in Touch</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <strong>Address</strong><br>
+                            123 Healthcare Avenue<br>
+                            Medical District, City 12345
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <strong>Phone</strong><br>
+                            General: (555) 123-4567<br>
+                            Emergency: 911
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">⏰</div>
+                        <div>
+                            <strong>Hours</strong><br>
+                            24/7 Emergency Care<br>
+                            Outpatient: 8 AM - 6 PM
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉</div>
+                        <div>
+                            <strong>Email</strong><br>
+                            info@medicarehospital.com
+                        </div>
+                    </div>
+                </div>
+                <script src="FP.js"></script>
+                <div class="perfume">
+                    <h2>Book Appointment</h2>
+                    <form id="appointmentForm">
+                        <label for="name">Patient Name:</label>
+                        <input type="text" id="name" required>
+                        <label for="doctor">Choose Doctor:</label>
+                        <select id="doctor" required>
+                            <option value="">--Select--</option>
+                            <option value="Dr. Smith">Dr. Smith</option>
+                            <option value="Dr. Johnson">Dr. Johnson</option>
+                            <option value="Dr. Patel">Dr. Patel</option>
+                        </select>
+                        <label for="date">Appointment Date:</label>
+                        <input type="date" id="date" required>
+                        <label for="time">Appointment Time:</label>
+                        <input type="time" id="time" required>
+                        <button type="submit">Book Appointment</button>
+                    </form>
+                <div id="confirmation"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="lastbar">
+            <p>&copy; 2025 MediCare Hospital. All rights reserved. | <a href="#" style="color: #87ceeb;">Privacy Policy</a> | <a href="#" style="color: #87ceeb;">Terms of Service</a></p>
+        </div>
+    </footer>
+</body>
+</html>
